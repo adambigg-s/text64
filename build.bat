@@ -1,4 +1,5 @@
 @echo off
+set arg1=%1
 
 clang ^
 	-I ./vendor/minifb/include ^
@@ -9,7 +10,8 @@ clang ^
 	-lgdi32 ^
 	-luser32 ^
 	-lwinmm ^
-	-o out.exe
+	-o out.exe ^
+	-O3
 
-out.exe
+out.exe %arg1%
 
